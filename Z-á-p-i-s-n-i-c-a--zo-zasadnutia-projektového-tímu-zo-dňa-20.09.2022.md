@@ -37,19 +37,27 @@ uznesenie č. 2
 Projektový tím:
 
 Volí manažéra komunikácie projektového tímu:
+
 Meno a priezvisko: Michal Uhrin
+
 Funkcia vzniká (dátum): 20.9.2022
 
 Volí manažéra práce projektového tímu:
+
 Meno a priezvisko: Jozef Kolek
+
 Funkcia vzniká (dátum): 20.9.2022
 
 Volí manažéra dokumentácie projektového tímu:
+
 Meno a priezvisko: Roman Božik
+
 Funkcia vzniká (dátum): 20.9.2022
 
 Volí manažéra implementácie projektového tímu:
+
 Meno a priezvisko: Terézia Strišovská
+
 Funkcia vzniká (dátum): 20.9.2022
 
 Uznesenie č. 2 bolo prijaté v pomere hlasov takto :
@@ -59,7 +67,8 @@ AD 3. (Voľba dátumu stretnutia so zadávateľom projektu)
 
 Po hlasovaní bolo prijaté nasledovné
 
-uznesenie č.3 Projektový tím sa zhodol na dátumoch 26.09.2022 alebo 27.09.2022 v závislosti od dostupnosti zadávateľa.
+uznesenie č.3 
+Projektový tím sa zhodol na dátumoch 26.09.2022 alebo 27.09.2022 v závislosti od dostupnosti zadávateľa.
 
 Uznesenie č. 3 bolo prijaté v pomere hlasov takto :
 za : 100%, proti : 0%, zdržal sa : 0%
