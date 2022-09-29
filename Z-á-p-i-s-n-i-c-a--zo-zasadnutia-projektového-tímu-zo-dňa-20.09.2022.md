@@ -32,6 +32,7 @@ za : 100%, proti : 0%, zdržal sa : 0%
 
 AD 2. (Voľba orgánov projektového tímu)
 Po hlasovaní bolo prijaté nasledovné
+
 uznesenie č. 2
 Projektový tím:
 
