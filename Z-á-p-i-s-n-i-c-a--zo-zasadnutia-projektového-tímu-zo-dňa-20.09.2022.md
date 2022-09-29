@@ -22,6 +22,7 @@ Vedúci zasadnutia projektového tímu privítal všetkých prítomných a infor
 
 uznesenie č. 1
 Projektový tím konštatuje svoje riadne zvolanie a pozvanie všetkých súčasných členov a tiež konštatuje svoju uznášania schopnosť.
+
 Zasadnutie bude viesť: Jozef Kolek
 Zapisovateľom je: Roman Božik
 Overovateľom je: Michal Uhrin
