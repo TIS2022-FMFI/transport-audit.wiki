@@ -62,6 +62,7 @@ za : 100%, proti : 0%, zdržal sa : 0%
 
 AD 4. (Záver)
 Rokovanie projektového tímu jeho predsedajúci uzavrel.
+
 Zasadnutie viedol: Jozef Kolek 
 Zapisovateľ: Roman Božik
 Overovateľ: Michal Uhrin 
