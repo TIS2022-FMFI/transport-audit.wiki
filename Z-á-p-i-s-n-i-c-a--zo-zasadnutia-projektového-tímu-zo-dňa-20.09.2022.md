@@ -66,5 +66,7 @@ AD 4. (Záver)
 Rokovanie projektového tímu jeho predsedajúci uzavrel.
 
 Zasadnutie viedol: Jozef Kolek 
+
 Zapisovateľ: Roman Božik
+
 Overovateľ: Michal Uhrin 
