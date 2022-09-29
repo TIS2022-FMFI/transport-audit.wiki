@@ -56,7 +56,9 @@ Uznesenie č. 2 bolo prijaté v pomere hlasov takto :
 za : 100%, proti : 0%, zdržal sa : 0%
 
 AD 3. (Voľba dátumu stretnutia so zadávateľom projektu)
+
 Po hlasovaní bolo prijaté nasledovné
+
 uznesenie č.3 Projektový tím sa zhodol na dátumoch 26.09.2022 alebo 27.09.2022 v závislosti od dostupnosti zadávateľa.
 
 Uznesenie č. 3 bolo prijaté v pomere hlasov takto :
