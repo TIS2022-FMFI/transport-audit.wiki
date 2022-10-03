@@ -1,1 +1,1 @@
-Welcome to the transport-audit wiki!
+Zápisnice napravo v menu :)
